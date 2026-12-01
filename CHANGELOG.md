@@ -1,3 +1,16 @@
+## v0.22.1 (December 01, 2026)
+
+
+IMPROVEMENTS:
+
+* ui: Switch Shiki to @shikijs/core with the JS regex engine and only yaml, json, and github-light grammars (~12 MB to 188 KB) [[GH-480](https://github.com/danroux/sk8l-ui/issues/480)]
+
+DEPENDENCIES:
+
+* ci/dependabot: npm:(deps): bump cronstrue from 3.38.0 to 3.43.0 [[GH-477](https://github.com/danroux/sk8l-ui/issues/477)]
+* ci/dependabot: npm:(deps): bump rollup from 4.67.4 to 4.68.8 [[GH-483](https://github.com/danroux/sk8l-ui/issues/483)]
+* ci/dependabot: npm:(deps-dev): bump @vitejs/plugin-vue from 6.0.10 to 6.0.11 [[GH-468](https://github.com/danroux/sk8l-ui/issues/468)]
+
 ## v0.22.0 (November 20, 2026)
 
 
