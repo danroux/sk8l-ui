@@ -2590,12 +2590,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cronstrue@npm:^3.43.0":
-  version: 3.43.0
-  resolution: "cronstrue@npm:3.43.0"
+"cronstrue@npm:^3.51.0":
+  version: 3.51.0
+  resolution: "cronstrue@npm:3.51.0"
   bin:
     cronstrue: bin/cli.js
-  checksum: 10c0/d4820bd6aff588567c05b6d159e57c4fbf0a8a7caf31c3bf8522b2bfccdfe289395331ab6571d25175550cf5259960844a7b7ff376ea39598b46243ced795b72
+  checksum: 10c0/08c36c771443dc405a5e221f82534fe3849f757a1437f2ab948196321caafbc32765893922e8ba3ac4c0d9d96d319df72ee4c7b438ee5ed26f57689cfc1ff639
   languageName: node
   linkType: hard
 
@@ -5672,7 +5672,7 @@ __metadata:
     "@vue/eslint-config-typescript": "npm:^14.9.0"
     "@vue/test-utils": "npm:^2.5.1"
     "@vue/tsconfig": "npm:^0.9.1"
-    cronstrue: "npm:^3.43.0"
+    cronstrue: "npm:^3.51.0"
     eslint: "npm:^10.14.0"
     eslint-plugin-import: "npm:^2.32.0"
     eslint-plugin-vue: "npm:^10.12.1"
